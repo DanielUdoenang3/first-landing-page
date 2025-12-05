@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <img src="reload.jfif" alt="">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Type</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+        </nav>
+        <div class="main-content">
+            <div class="image-darnang">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="img2.jpeg" alt=""></div>
+                        <div class="swiper-slide"><img src="img5.jpeg" alt=""></div>
+                        <div class="swiper-slide"><img src="img4.jpeg" alt=""></div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-text">
+                <h1>Use our trusted service to build your dream home</h1>
+                <p>We combine expert craftsmanship with top-quality materials to bring your vision to life. From design to completion, we ensure every detail reflects strength, style, and reliability.</p>
+                <button>Get Started</button>
+            </div>
+            <div class="right">
+                <div class="box">
+                    <div class="img">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div class="innerbox">
+                        <h3>100% Durable and Reliable</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="img">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <div class="innerbox">
+                        <h3>Engineered for Performance</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="img">
+                        <i class="fa-solid fa-hammer"></i>
+                    </div>
+                    <div class="innerbox">
+                        <h3>100% Trusted Craftsmanship</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="far fa-envelope"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            spaceBetween: 30,
+            centeredSlides: true,
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+        });
+    </script>
+</body>
+
+</html>
